@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width,initial-scale=1'>
+    <title>Top Charts</title>
+    <link href='https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap' rel='stylesheet'>
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif}
+        body{background:#f5f5f5;padding:10px}
+        .wrap{max-width:1050px;margin:auto}
+        .head{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+        .head h2{font-size:28px}
+        .head a{color:#d61f2c;text-decoration:none;font-weight:600}
+        .grid{display:grid;grid-template-columns:1fr 1fr;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,.08)}
+        .item{display:flex;align-items:center;padding:12px;border-bottom:1px solid #eee}
+        .item:nth-child(odd){border-right:1px solid #eee}
+        .no{width:22px;color:#888;font-weight:700}
+        .icon{width:42px;height:42px;border-radius:10px;object-fit:cover;margin:0 10px;flex-shrink:0}
+        .info{flex:1}
+        .name{font-size:15px;font-weight:600}
+        .desc,.rate{font-size:11px;color:#777}
+        .btn{background:linear-gradient(135deg,#ef3a43,#bf1020);color:#fff;text-decoration:none;padding:8px 15px;border-radius:20px;font-size:11px;font-weight:600}
+        @media(max-width:768px){
+            .grid{grid-template-columns:1fr}
+            .item:nth-child(odd){border-right:none}
+            .head h2{font-size:22px}
+        }
+    </style>
+</head>
+<body>
+    <div class='wrap'>
+        <div class='head'>
+            <div>
+                <h2>Top Charts</h2>
+                <small>Most installed this week</small>
+            </div>
+            <a href='https://www.teenpattiupdate.com/latest-version'>View All →</a>
+        </div>
+        <div class='grid'>
+            <!-- 1. Teen Patti Master -->
+            <div class="item">
+                <div class="no">1</div>
+                <img class="icon" src="https://lh3.googleusercontent.com/sitesv/AA5AbUAH-OLoUwECbJzK_jFR8HVJfkyhyYVIrv9UO-OUoLn0G7qlpYHK9fTm00nlgEmhtUh6l42w3y3A5H2yZuSKPBgV66gYOUXYekvN4Masc0l1xyVyGAqjjB05hEdwSHa3YJ6E058DI9hKlwccaeKmnZThkBIssacQPzJkwXVf849jheZAyzSa7jQLw2rX=w1280" alt="Teen Patti Master">
+                <div class="info">
+                    <div class="name">Teen Patti Master</div>
+                    <div class="desc">Latest Version • Updated 2026</div>
+                    <div class="rate">★★★★★ 4.8 • 95K+</div>
+                </div>
+                <a class="btn" href="https://www.teenpattiupdate.com/latest-version">GET</a>
+            </div>
+
+            <!-- 2. Teen Patti Gold -->
+            <div class="item">
+                <div class="no">2</div>
+                <img class="icon" src="https://lh3.googleusercontent.com/sitesv/AA5AbUArAjZePWHK-gL7Ek84OUFgDg7lmRRyDUxhfAU7UvDXZGeTaJ4-4gkF_IsVg_vglGHIeLbKSTUsbmxjrZ38iwKNpWVIJkxqmV-DPAKC0yo6r4uJdcBoL2TzpXTPx-yeykOTinibbjwZeqXdLg-S0DLy9v1578QJgmc8ExB8Zx0KaMttzPDdAWvZ5FMP=w1280" alt="Teen Patti Gold">
+                <div class="info">
+                    <div class="name">Teen Patti Gold</div>
+                    <div class="desc">Latest Version • Updated 2026</div>
+                    <div class="rate">★★★★★ 4.7 • 90K+</div>
+                </div>
+                <a class="btn" href="https://www.teenpattiupdate.com/latest-version">GET</a>
+            </div>
+
+            <!-- 3. Teen Patti Joy -->
+            <div class="item">
+                <div class="no">3</div>
+                <img class="icon" src="https://lh3.googleusercontent.com/sitesv/AA5AbUC8e1eVtBXAzMaBFGYoEqiGWq19OxAK-YtzJldYJyMTtgXgXC6XT17UzMM7GpoSsFRrHjPmm6XlrFrwl83f43xAT-kWWHmGSr0zqMUNjWqTtPAcPZ9tpRGEm5Hp81nAzO1sUKd2ry0ZEr0Y2_3Ck_t_rF5tr_TZ5w7_71mFHVcnQ-HOzfGPG0pYoH20Rss=w1280" alt="Teen Patti Joy">
+                <div class="info">
+                    <div class="name">Teen Patti Joy</div>
+                    <div class="desc">Latest Version • Updated 2026</div>
+                    <div class="rate">★★★★★ 4.9 • 85K+</div>
+                </div>
+                <a class="btn" href="https://www.teenpattiupdate.com/latest-version">GET</a>
+            </div>
+
+            <!-- 4. Teen Patti Star -->
+            <div class="item">
+                <div class="no">4</div>
+                <img class="icon" src="https://lh3.googleusercontent.com/sitesv/AA5AbUB78jdEtVuDzulO9WcuT7Z3wuheK_jeCqZRl2m2xSoyaxTbSXOVVp3YBkrtyFWcp-Tso9s2P8lGhN8_3wNTTm8pADgcxJ89bLcqmp6fxfpv_hW6I2D92_7xjoVL_Ne9Yx2qC5Xdf7lCm0ZOvWtz1sN8McUQfnBDgzB1mlWeL91c1wGZNnsrIGmoeTwr=w1280" alt="Teen Patti Star">
+                <div class="info">
+                    <div class="name">Teen Patti Star</div>
+                    <div class="desc">Latest Version • Updated 2026</div>
+                    <div class="rate">★★★★★ 4.8 • 80K+</div>
+                </div>
+                <a class="btn" href="https://www.teenpattiupdate.com/latest-version">GET</a>
+            </div>
+
+            <!-- 5. Teen Patti Lucky -->
+            <div class="item">
+                <div class="no">5</div>
+                <img class="icon" src="https://lh3.googleusercontent.com/sitesv/AA5AbUBjSaw7JsZRLu2CmbmWIh7APdHxk6NemqPlsmv3s5ku8BSTyst6FczJLx2-n4LONhGCbvU0YweifZs9cgdpjvw39rk1_1aNt4AR3R1a_pMOO9KPjefDlEKlBZ19s6TMJw45AgrRV2FceFIPqNtPFjjza492o8gWPzZmG1UuIaw5Mx-33ZZPPZevHn0hs4w=w1280" alt="Teen Patti Lucky">
+                <div class="info">
+                    <div class="name">Teen Patti Lucky</div>
+                    <div class="desc">Latest Version • Updated 2026</div>
+                    <div class="rate">★★★★★ 4.7 • 75K+</div>
+                </div>
+                <a class="btn" href="https://www.teenpattiupdate.com/latest-version">GET</a>
+            </div>
+
+            <!-- 6. Teen Patti Royal -->
+            <div class="item">
+                <div class="no">6</div>
+                <img class="icon" src="https://lh3.googleusercontent.com/sitesv/AA5AbUBr_5r3qedIhlvvQHJ6tFYbsiEUbcLtnHd1kNpn4Winnf2El8G5LrFgytjP_6Nz6I3fKur4N0PkmDhScVwXjYFvFZWYIYmReKN2IVhYdC8qHrFW6k86lVpA5kVdcRvnb2XwxWoDJzBArDXIp9lbZ43pg3rgySy1FjRSA2bQJM0lmsr8QccCYb3ZGm5K=w1280" alt="Teen Patti Royal">
+                <div class="info">
+                    <div class="name">Teen Patti Royal</div>
+                    <div class="desc">Latest Version • Updated 2026</div>
+                    <div class="rate">★★★★★ 4.9 • 70K+</div>
+                </div>
+                <a class="btn" href="https://www.teenpattiupdate.com/latest-version">GET</a>
+            </div>
+
+            <!-- 7. Teen Patti Club -->
+            <div class="item">
+                <div class="no">7</div>
+                <img class="icon" src="https://lh3.googleusercontent.com/sitesv/AA5AbUBpowqF88ZhCcmeSBH5LecHLXYAnQyGrCTQ_L-czyFyyc8VsUMs0RUjm6MwbHOtS9-eGJ6QRHkH_BGi0mxY4Fh8wn4Y2w35hTv_aMGc0I7CraBg2RS3oDMfHqe2pHASM1R-Ttg9EQBLyjukipIuOP6nnLfbEZCZsdt7JbebBspRo9UVxGjdkrm4Q1Vt=w1280" alt="Teen Patti Club">
+                <div class="info">
+                    <div class="name">Teen Patti Club</div>
+                    <div class="desc">Latest Version • Updated 2026</div>
+                    <div class="rate">★★★★★ 4.8 • 65K+</div>
+                </div>
+                <a class="btn" href="https://www.teenpattiupdate.com/latest-version">GET</a>
+            </div>
+
+            <!-- 8. Teen Patti Go -->
+            <div class="item">
+                <div class="no">8</div>
+                <img class="icon" src="https://lh3.googleusercontent.com/sitesv/AA5AbUCgTmkBhtq1W93iyUFpVfyzF-LzCydjZa_TkxFrJygjA0hoI7oelZpjkyEYCoTe9QjoT5rUAgIbHOODjTGOBNqLi7f-hJ54FGCdH5celTJyOhExuFHBxEbo3erl42OaOe1q1OZOmGHrrzOSMqlUEzSvLpRTemMcp0NaLxNnwBYk2EVC_MEIJcgK_01yePI=w1280" alt="Teen Patti Go">
+                <div class="info">
+                    <div class="name">Teen Patti Go</div>
+                    <div class="desc">Latest Version • Updated 2026</div>
+                    <div class="rate">★★★★★ 4.7 • 60K+</div>
+                </div>
+                <a class="btn" href="https://www.teenpattiupdate.com/latest-version">GET</a>
+            </div>
+
+            <!-- 9. Teen Patti Max -->
+            <div class="item">
+                <div class="no">9</div>
+                <img class="icon" src="https://lh3.googleusercontent.com/sitesv/AA5AbUAWGCNwS42ava4DJOhBdODvYlYKtKa5PNpsxDFZtyakA299PN0WONEMM_NP65q_IyPRKg6apCWPC-PWk_2nokDJsdjSuaNoRI8jOSoW8zqppa-5cN1LRjW938H9SxvMnbdmTj14YX6Jnu4EYK6NStY9PSuDUbBspyt4D33Qd9MeegHmVld3EM0WkBud=w1280" alt="Teen Patti Max">
+                <div class="info">
+                    <div class="name">Teen Patti Max</div>
+                    <div class="desc">Latest Version • Updated 2026</div>
+                    <div class="rate">★★★★★ 4.9 • 55K+</div>
+                </div>
+                <a class="btn" href="https://www.teenpattiupdate.com/latest-version">GET</a>
+            </div>
+
+            <!-- 10. Teen Patti Ace -->
+            <div class="item">
+                <div class="no">10</div>
+                <img class="icon" src="https://lh3.googleusercontent.com/sitesv/AA5AbUBAlAnYEnycV7-97NkrWTaNxFaNm57bF-CpyAPHTSGJ9a5BEsYBDqCA3IzKU7_bz1_1Le5qDTEz81YiEdx8n8t0wtVLamQ7TMAJn6zJVZT9_iOgcFQTYiJcvTPgAc77ZZ7V8nOLZQ9llcbl1cpZ3aaV7A1GLN85vqZV8iOdeJC4IwP8yDwizn5EyqRlc_k=w1280" alt="Teen Patti Ace">
+                <div class="info">
+                    <div class="name">Teen Patti Ace</div>
+                    <div class="desc">Latest Version • Updated 2026</div>
+                    <div class="rate">★★★★★ 4.8 • 50K+</div>
+                </div>
+                <a class="btn" href="https://www.teenpattiupdate.com/latest-version">GET</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
